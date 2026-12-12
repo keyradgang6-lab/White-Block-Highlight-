@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.novautils.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "CameraMixin",
+    "FreecamFreezeMixin",
+    "FallDamageMixin",
+    "GameRendererMixin",
+    "WeatherRenderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "novautils",
+  "version": "${version}",
+  "name": "NovaUtils",
+  "description": "A clean, modular client-side utility mod: HUD overlays, ore/entity ESP, freecam, waypoints and a built-in AI assistant panel. No gameplay-rule bypassing, no multiplayer-unfair automation.",
+  "authors": [
+    "You"
+  ],
+  "contact": {
+    "homepage": "https://github.com/YOUR_USERNAME/NovaUtils",
+    "sources": "https://github.com/YOUR_USERNAME/NovaUtils",
+    "issues": "https://github.com/YOUR_USERNAME/NovaUtils/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/novautils/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.novautils.NovaUtilsClient"
+    ]
+  },
+  "mixins": [
+    "novautils.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
